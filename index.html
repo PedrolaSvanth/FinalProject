@@ -1,0 +1,35 @@
+<!DOCTYPE html> <!-- Inicio codigo HTML -->
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedro Maps</title> <!-- Titulo da pagina -->
+    <link rel="stylesheet" href="./assets/css/login.css" /> <!-- Referenciando onde está o css do site ( peguei um css de um site qualquer )-->
+</head>
+
+<body>
+    <form action="./controllers/login.php" method="POST"> <!-- Para onde o formulario vai enviar os dados para verificar se existe no banco -->
+        <div class="login-container"> <!-- Classe do CSS --> 
+            <h1>Pedro Maps</h1>
+
+            <div class="input-group"> <!-- Onde o usuario vai colocar o email que foi cadastrado -->
+                <label for="email">Email</label> 
+                <input type="email" id="email" name="email" placeholder="seuemail@email.com">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Senha</label> <!-- Onde o usuario vai colocar a senha que foi cadastrada -->
+                <input type="password" id="password" name="password" placeholder="••••••••">
+            </div>
+
+            <button type="submit">Realizar login</button> <!-- O botão que vai acionar o POST e vai enviar os dados que foram colocados no formulario para serem verificados-->
+
+            <div class="footer">
+                Não tem uma conta? <a href="cadastro.html">Realizar Cadastro</a> <!-- Onde o usuario vai cadastrar a conta se o usuario nao tiver conta  -->
+            </div>
+        </div>
+    </form>
+</body>
+
+</html> <!-- Acabou o codigo em PHP -->
